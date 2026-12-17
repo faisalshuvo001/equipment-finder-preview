@@ -1,8 +1,8 @@
 {
   "name": "Equipment Finder",
   "short_name": "Equipment Finder",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/equipment-finder-preview/",
+  "scope": "/equipment-finder-preview/",
   "display": "standalone",
   "background_color": "#F3F5F8",
   "theme_color": "#0F1B2D",
